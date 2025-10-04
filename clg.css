@@ -1,0 +1,203 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 10px 10px;
+    background-color: #e8e4df; /* subtle neutral gray */
+    color: #333;
+    transition: background-color 0.5s;
+}
+
+header, footer {
+    background-color: #2b3e50;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+}
+
+nav {
+    background-color: #1f2a36;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f0a500;
+    transform: scale(1.1);
+}
+
+/* Home Page Images */
+.home-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.home-images div {
+    margin: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-images div:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.home-images img {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    transition: transform 0.5s;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #2b3e50;
+    color: #fff;
+}
+
+/* Forms */
+form {
+    width: 60%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin: 10px 0 5px;
+}
+
+form input, form select, form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: border 0.3s;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    border: 2px solid #f0a500;
+    outline: none;
+}
+
+form button {
+    width: 150px;
+    padding: 10px;
+    border: none;
+    background-color: #f0a500;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+form button:hover {
+    background-color: #d18e00;
+    transform: scale(1.05);
+}
+
+/* Feedback Page */
+.feedback-list {
+    width: 60%;
+    margin: 20px auto;
+}
+
+.feedback-list div {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #fff;
+    transition: transform 0.3s;
+}
+
+.feedback-list div:hover {
+    transform: translateX(5px);
+}
+/* Course List Styling (replaces table) */
+.course-list {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.course-item {
+    border: 1px solid #8b5e3c; /* deep brown border */
+    border-radius: 10px;
+    padding: 15px 20px;
+    background-color: #f5f0e1; /* light brown background */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+.course-item h3 {
+    margin: 0 0 10px 0;
+    color: #5c4033; /* dark brown title */
+}
+
+.course-item p {
+    margin: 5px 0;
+    color: #333;
+}
+
+/* Search Input */
+#courseSearch {
+    width: 80%;
+    margin: 0 auto 20px;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #a67c52; /* accent brown */
+}
+
+
+/* Footer */
+footer p {
+    margin: 5px 0;
+    position:pixed;
+    padding:10px 10px;
+}

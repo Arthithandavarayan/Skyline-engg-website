@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback - ABC Engineering College</title>
+<link rel="stylesheet" href="clg.css">
+</head>
+<body>
+
+<header>
+    <h1>Skyline Engineering College</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2 style="text-align:center; margin-top:20px;">Feedback</h2>
+    <form id="feedbackForm">
+        <label for="fName">Name</label>
+        <input type="text" id="fName" required>
+
+        <label for="fMessage">Feedback</label>
+        <textarea id="fMessage" rows="5" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="feedbackList" class="feedback-list"></div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Skyline Engineering College</p>
+    <p>Email: info@Skylineengineering.edu | Phone: +91 12345 67890</p>
+</footer>
+
+<script src="clg.js"></script>
+</body>
+</html>
